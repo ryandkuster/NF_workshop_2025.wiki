@@ -21,13 +21,13 @@ git clone https://github.com/ryandkuster/NF_workshop_2025.git
 The srun command, like many slurm commands, requires users to request a project account, partition, qos, nodes, ntasks, and time. Here's an example request for a node with 2 maximum processes running at a given time.
 
 ```
-srun --account isaac-UTK0411 \                                                
-     --partition=short \                                        
-     --qos=short \                                                       
-     --nodes=1 \                                                            
-     --cpus-per-task=20 \                                               
-     --mem=20G \                                                        
-     --time=0-03:00:00 \                                        
+srun --account isaac-UTK0411 \
+     --partition=short \
+     --qos=short \
+     --nodes=1 \
+     --cpus-per-task=20 \
+     --mem=20G \
+     --time=0-03:00:00 \
      --pty /bin/bash
 ```
 
