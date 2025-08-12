@@ -36,7 +36,8 @@ After running the command, you should your prompt has changed from "login" to a 
 If you ever want to check which node was allocated, or see your time utilized, run the following from any node:
 
 ```
-squeue -u <user>
+squeue -u $USER
+squeue --me # identical to above
 ```
 
 # Using module to load Nextflow
