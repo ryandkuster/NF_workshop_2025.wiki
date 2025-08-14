@@ -16,6 +16,16 @@ cd $USER
 git clone https://github.com/ryandkuster/NF_workshop_2025.git
 ```
 
+We'll need a few small files for the workshop, so change into the `raw_data` directory and download the files using wget.
+
+```
+cd /lustre/isaac24/proj/UTK0411/$USER/NF_workshop_2025/raw_data/fastq_seqs
+bash get_fastq_seqs.sh
+cd /lustre/isaac24/proj/UTK0411/$USER/NF_workshop_2025/raw_data/refs
+bash get_refs.sh
+```
+
+
 # Request interactive computing resources using salloc
 
 The srun command, like many slurm commands, requires users to request a project account, partition, qos, nodes, ntasks, and time. Here's an example request for a node with 2 maximum processes running at a given time.
