@@ -6,13 +6,13 @@ Welcome to the 2025 Nextflow workshop wiki!
 
 |**Time**|**Lecture**                |**Lab**                             |
 |:-      |:-                         |:-                                  |
-||[Workshop Overview]()|                                    |
+||[Workshop Overview](https://docs.google.com/presentation/d/1qxpa7Dy5uQGrlDkdpOVwtiNySWpIR64W5VPoaEpIyjY/edit?usp=share_link)|                                    |
 ||                           |[[Lab 01: Introduction to ISAAC‐NG]]|
-||[Introduction to Nextflow]()|                                    |
+||[Introduction to Nextflow](https://docs.google.com/presentation/d/1qxpa7Dy5uQGrlDkdpOVwtiNySWpIR64W5VPoaEpIyjY/edit?usp=share_link)|                                    |
 ||                           |[[Lab 02: Processes and Workflows]] |
-||[Nextflow output]()|                                    |
+||[Nextflow output](https://docs.google.com/presentation/d/12xe8ryGRB9QU_8WPBIHOEirxk5Bytq5VHxmM2EeXIbs/edit?usp=share_link)|                                    |
 ||                           |[[Lab 03: Parsing Nextflow Output]] |
-||[Nextflow projects]()|                             |
+||[Nextflow projects](https://docs.google.com/presentation/d/12xe8ryGRB9QU_8WPBIHOEirxk5Bytq5VHxmM2EeXIbs/edit?usp=share_link)|                             |
 ||                           |[[Lab 04: Structuring Projects and Inputs]]|
 ||10 minute break            | :coffee:                    |               |
 ||                           |[[Lab 06: Calling Containers with Nextflow]]|
