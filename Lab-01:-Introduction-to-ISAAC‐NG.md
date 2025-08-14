@@ -2,7 +2,7 @@
 
 ## Accessing the server
 
-If you're comfortable using ssh on your own, feel free to. Otherwise, Head over to Open OnDemand, login, then click on the `Clusters` drop-down tab, then `ISAAC Shell Access`.
+If you're comfortable using ssh on your own, feel free to. Otherwise, Head over to [Open OnDemand](https://oit.utk.edu/hpsc/isaac-open-enclave-new-kpb/open-ondemand-user-guide-isaac-ng/), login, then click on the `Clusters` drop-down tab, then `ISAAC Shell Access`.
 
 Attendees of this workshop have a dedicated project directory on ISAAC-NG.
 
