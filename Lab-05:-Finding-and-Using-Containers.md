@@ -38,3 +38,15 @@ process FASTQC {
 ...
 }
 ```
+
+You will also need the following somewhere in your pipeline (likely `nextflow.config` will be a good spot).
+
+```
+singularity {
+    enabled = true
+    cacheDir = "${SCRATCHDIR}/singularity/"
+    autoMounts = true
+}
+```
+
+
