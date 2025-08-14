@@ -14,7 +14,6 @@ Welcome to the 2025 Nextflow workshop wiki!
 ||                           |[[Lab 03: Parsing Nextflow Output]] |
 ||[Nextflow projects](https://docs.google.com/presentation/d/12xe8ryGRB9QU_8WPBIHOEirxk5Bytq5VHxmM2EeXIbs/edit?usp=share_link)|                             |
 ||                           |[[Lab 04: Structuring Projects and Inputs]]|
-||10 minute break            | :coffee:                    |               |
 ||                           |[[Lab 06: Calling Containers with Nextflow]]|
 ||                           |[[Lab 07: Putting it all together]]|
 
