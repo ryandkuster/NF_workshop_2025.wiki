@@ -16,7 +16,6 @@ Welcome to the 2025 Nextflow workshop wiki!
 ||                           |[[Lab 04: Structuring Projects and Inputs]]|
 ||10 minute break            | :coffee:                    |               |
 ||                           |[[Lab 06: Calling Containers with Nextflow]]|
-||                           |[[Lab 07: Building Containers with Docker]]|
 ||                           |[[Lab 08: Putting it all together]]|
 
 
