@@ -22,3 +22,19 @@ Although we can just pull the latest image, it's a good practice to look at the 
 After assessing the tags and finding the desired version, click on "Fetch Tag" and choose a platform to see an easily copy-and-paste link to the container. For example, `quay.io/biocontainers/fastqc:0.12.1--hdfd78af_0`.
 
 <img src='https://github.com/ryandkuster/NF_workshop/blob/main/images/quay_fetch.png' width="800">
+
+## Using containers in nextflow pipeline processes
+
+Assuming the environment you call a nextflow pipeline from has apptainer (singularity) enabled, you can call any tool with a corresponding docker/singularity image by adding the "container" variable to the `process directives`. Previously, we addressed adding a publish directory in this space.
+
+For example, a process called `FASTQC` might have the following container statement:
+```{nextflow}
+process FASTQC {
+    container = "quay.io/biocontainers/fastqc:0.12.1--hdfd78af_0"
+
+    input:
+        path fastq_file
+
+...
+}
+```
