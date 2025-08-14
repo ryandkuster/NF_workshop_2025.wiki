@@ -59,7 +59,7 @@ Midway down the file, we see new settings defining a [singularity scope](https:/
 ```
 singularity {
     enabled = true
-    cacheDir = "${HOME}/singularity/"
+    cacheDir = "${SCRATCHDIR}/singularity/"
     autoMounts = true
 }
 ```
