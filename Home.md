@@ -4,19 +4,19 @@ Welcome to the 2025 Nextflow workshop wiki!
 
 [Recording]()
 
-|**Time**|**Lecture**                |**Lab**                             |
-|:-      |:-                         |:-                                  |
-|9:00|[Workshop Overview](https://docs.google.com/presentation/d/1qxpa7Dy5uQGrlDkdpOVwtiNySWpIR64W5VPoaEpIyjY/edit?usp=share_link)|                                    |
-|9:15|                           |[[Lab 01: Introduction to ISAAC‐NG]]|
-||[Introduction to Nextflow](https://docs.google.com/presentation/d/1DuqkjK5mmakM-LAoJwGw-urGOXFVTpCw5ACvdKQ3Leg/edit?usp=share_link)|                                    |
-||                           |[[Lab 02: Processes and Workflows]] |
-||[Nextflow output](https://docs.google.com/presentation/d/12xe8ryGRB9QU_8WPBIHOEirxk5Bytq5VHxmM2EeXIbs/edit?usp=share_link)|                                    |
-||                           |[[Lab 03: Parsing Nextflow Output]] |
-||[Nextflow projects](https://docs.google.com/presentation/d/12xe8ryGRB9QU_8WPBIHOEirxk5Bytq5VHxmM2EeXIbs/edit?usp=share_link)|                             |
-||                           |[[Lab 04: Structuring Projects and Inputs]]|
-||                           |[[Lab 05: Finding and Using Containers]]|
-||                           |[[Lab 06: Calling Containers with Nextflow]]|
-||                           |[[Lab 07: Putting it all together]]|
+|**Lecture**                |**Lab**                             |
+|:-                         |:-                                  |
+|[Workshop Overview](https://docs.google.com/presentation/d/1qxpa7Dy5uQGrlDkdpOVwtiNySWpIR64W5VPoaEpIyjY/edit?usp=share_link)|                                    |
+|                           |[[Lab 01: Introduction to ISAAC‐NG]]|
+|[Introduction to Nextflow](https://docs.google.com/presentation/d/1DuqkjK5mmakM-LAoJwGw-urGOXFVTpCw5ACvdKQ3Leg/edit?usp=share_link)|                                    |
+|                           |[[Lab 02: Processes and Workflows]] |
+|[Nextflow output](https://docs.google.com/presentation/d/12xe8ryGRB9QU_8WPBIHOEirxk5Bytq5VHxmM2EeXIbs/edit?usp=share_link)|                                    |
+|                           |[[Lab 03: Parsing Nextflow Output]] |
+|[Nextflow projects](https://docs.google.com/presentation/d/12xe8ryGRB9QU_8WPBIHOEirxk5Bytq5VHxmM2EeXIbs/edit?usp=share_link)|                             |
+|                           |[[Lab 04: Structuring Projects and Inputs]]|
+|                           |[[Lab 05: Finding and Using Containers]]|
+|                           |[[Lab 06: Calling Containers with Nextflow]]|
+|                           |[[Lab 07: Putting it all together]]|
 
 
 ## Data used in this course:
